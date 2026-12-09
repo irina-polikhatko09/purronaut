@@ -1,69 +1,29 @@
 {
-  
   "name": "purronaut-server",
-  
   "version": "1.0.0",
-  
   "private": true,
-  
   "type": "module",
-  
   "scripts": {
-    
     "dev": "tsx watch index.ts",
-    
     "start": "tsx index.ts",
-    
     "test": "NODE_ENV=test tsx --test tests/api.test.ts"
-    
   },
-  
   "dependencies": {
-    
+    "better-sqlite3": "^11.8.1",
     "cors": "^2.8.5",
-    
-    "express": "^4.21.2",
-    
-    "better-sqlite3": "^11.8.1"
-    
+    "express": "^4.21.2"
   },
-  
   "devDependencies": {
-    
     "@types/better-sqlite3": "^9.6.0",
-    
     "@types/cors": "^2.8.17",
-    
     "@types/express": "^5.0.0",
-    
     "@types/node": "^22.10.2",
-    
     "tsx": "^4.19.2",
-    
     "typescript": "^5.7.2"
-    
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3"
+    ]
   }
-  
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
