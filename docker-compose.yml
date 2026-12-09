@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    container_name: purronaut-api
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_PATH: /data/purronaut.db
+    volumes:
+      - purronaut-data:/data
+    restart: unless-stopped
+
+volumes:
+  purronaut-data:
